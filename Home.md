@@ -3,3 +3,5 @@
 https://www.uuidgenerator.net/
 
 https://currentmillis.com/
+
+https://en.wikipedia.org/wiki/JSON
